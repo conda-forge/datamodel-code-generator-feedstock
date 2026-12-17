@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: datamodel-code-generator
-  version: "0.112.0"
+  version: "0.113.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/datamodel_code_generator-${{ version }}.tar.gz
-  sha256: f4811328f5d4de970bbbe40729252c6094648e76692faa86ed21ebc162c0ce42
+  sha256: d3845e333e52d0a6eb0531704756f719411b4317c766ea8c03e8d8d028dadfd7
 
 build:
   number: 0
